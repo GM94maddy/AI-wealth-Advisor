@@ -1,0 +1,7 @@
+asset_class,instrument,current_value,cost,risk_bucket
+Equity,Axis Bluechip Fund,350000,300000,High
+Equity,Nippon India Small Cap,150000,120000,Very High
+Debt,Liquid Fund,200000,200000,Low
+Debt,Short Term Debt,120000,120000,Low
+Gold,Sovereign Gold Bond,90000,80000,Medium
+Cash,Savings Account,50000,50000,Very Low
